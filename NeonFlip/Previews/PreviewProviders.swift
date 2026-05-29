@@ -149,43 +149,8 @@ struct TemplateGridCard_Previews: PreviewProvider {
 }
 
 // MARK: - Widget Entry Previews
-struct SmallWidget_Previews: PreviewProvider {
-    static let entry = NeonFlipEntry(
-        date: Date(),
-        hour: 10, minute: 30, second: 45,
-        templateID: .classicNeon,
-        glowColorComponents: (0, 1, 1),
-        digitFaceColorComponents: (1, 1, 1),
-        backgroundColorComponents: (0, 0, 0),
-        fontName: "digital",
-        glowIntensity: 0.75,
-        glowSpread: 0.6,
-        use24Hour: false,
-        showSeconds: true,
-        showDate: true,
-        showDayOfWeek: true,
-        backgroundStyle: "pureBlack",
-        backgroundOpacity: 1.0,
-        cardOpacity: 1.0,
-        cardCornerRadius: 8.0
-    )
-
-    static var previews: some View {
-        Group {
-            SmallWidgetView(entry: entry)
-                .previewContext(WidgetPreviewContext(family: .systemSmall))
-                .previewDisplayName("Small Widget")
-
-            MediumWidgetView(entry: entry)
-                .previewContext(WidgetPreviewContext(family: .systemMedium))
-                .previewDisplayName("Medium Widget")
-
-            LargeWidgetView(entry: entry)
-                .previewContext(WidgetPreviewContext(family: .systemLarge))
-                .previewDisplayName("Large Widget")
-        }
-    }
-}
+// Note: Widget previews must live in the NeonFlipWidget target.
+// Add a new file there: WidgetPreviews.swift (see below)
 
 // MARK: - All Templates Preview (scrollable gallery)
 struct AllTemplates_Previews: PreviewProvider {

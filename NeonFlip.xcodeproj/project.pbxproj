@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		0791E96E2FC9AB210075C872 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0791E96D2FC9AB210075C872 /* WidgetKit.framework */; };
 		0791E9702FC9AB210075C872 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0791E96F2FC9AB210075C872 /* SwiftUI.framework */; };
-		0791E9812FC9AB220075C872 /* ClockNeonFlipWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0791E96B2FC9AB210075C872 /* ClockNeonFlipWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0791E9812FC9AB220075C872 /* NeonFlipWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0791E96B2FC9AB210075C872 /* NeonFlipWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -29,7 +29,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				0791E9812FC9AB220075C872 /* ClockNeonFlipWidgetExtension.appex in Embed Foundation Extensions */,
+				0791E9812FC9AB220075C872 /* NeonFlipWidgetExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -37,34 +37,46 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0791E9372FC9A9FD0075C872 /* ClockNeonFlip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClockNeonFlip.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		0791E96B2FC9AB210075C872 /* ClockNeonFlipWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ClockNeonFlipWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0791E9372FC9A9FD0075C872 /* NeonFlip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeonFlip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0791E96B2FC9AB210075C872 /* NeonFlipWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NeonFlipWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		0791E96D2FC9AB210075C872 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		0791E96F2FC9AB210075C872 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		0791E9822FC9AB220075C872 /* Exceptions for "ClockNeonFlipWidget" folder in "ClockNeonFlipWidgetExtension" target */ = {
+		0791E9822FC9AB220075C872 /* Exceptions for "NeonFlipWidget" folder in "NeonFlipWidgetExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 0791E96A2FC9AB210075C872 /* ClockNeonFlipWidgetExtension */;
+			target = 0791E96A2FC9AB210075C872 /* NeonFlipWidgetExtension */;
+		};
+		0791E9CB2FC9AFAC0075C872 /* Exceptions for "NeonFlip" folder in "NeonFlipWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/CustomizationModel.swift,
+				Models/TemplateDefinitions.swift,
+				Views/NeonGlowModifier.swift,
+			);
+			target = 0791E96A2FC9AB210075C872 /* NeonFlipWidgetExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		0791E9392FC9A9FD0075C872 /* ClockNeonFlip */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ClockNeonFlip;
-			sourceTree = "<group>";
-		};
-		0791E9712FC9AB210075C872 /* ClockNeonFlipWidget */ = {
+		0791E9392FC9A9FD0075C872 /* NeonFlip */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				0791E9822FC9AB220075C872 /* Exceptions for "ClockNeonFlipWidget" folder in "ClockNeonFlipWidgetExtension" target */,
+				0791E9CB2FC9AFAC0075C872 /* Exceptions for "NeonFlip" folder in "NeonFlipWidgetExtension" target */,
 			);
-			path = ClockNeonFlipWidget;
+			path = NeonFlip;
+			sourceTree = "<group>";
+		};
+		0791E9712FC9AB210075C872 /* NeonFlipWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0791E9822FC9AB220075C872 /* Exceptions for "NeonFlipWidget" folder in "NeonFlipWidgetExtension" target */,
+			);
+			path = NeonFlipWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -92,8 +104,8 @@
 		0791E92E2FC9A9FD0075C872 = {
 			isa = PBXGroup;
 			children = (
-				0791E9392FC9A9FD0075C872 /* ClockNeonFlip */,
-				0791E9712FC9AB210075C872 /* ClockNeonFlipWidget */,
+				0791E9392FC9A9FD0075C872 /* NeonFlip */,
+				0791E9712FC9AB210075C872 /* NeonFlipWidget */,
 				0791E96C2FC9AB210075C872 /* Frameworks */,
 				0791E9382FC9A9FD0075C872 /* Products */,
 			);
@@ -102,8 +114,8 @@
 		0791E9382FC9A9FD0075C872 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				0791E9372FC9A9FD0075C872 /* ClockNeonFlip.app */,
-				0791E96B2FC9AB210075C872 /* ClockNeonFlipWidgetExtension.appex */,
+				0791E9372FC9A9FD0075C872 /* NeonFlip.app */,
+				0791E96B2FC9AB210075C872 /* NeonFlipWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -120,9 +132,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0791E9362FC9A9FD0075C872 /* ClockNeonFlip */ = {
+		0791E9362FC9A9FD0075C872 /* NeonFlip */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0791E9422FC9A9FE0075C872 /* Build configuration list for PBXNativeTarget "ClockNeonFlip" */;
+			buildConfigurationList = 0791E9422FC9A9FE0075C872 /* Build configuration list for PBXNativeTarget "NeonFlip" */;
 			buildPhases = (
 				0791E9332FC9A9FD0075C872 /* Sources */,
 				0791E9342FC9A9FD0075C872 /* Frameworks */,
@@ -135,18 +147,18 @@
 				0791E9802FC9AB220075C872 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				0791E9392FC9A9FD0075C872 /* ClockNeonFlip */,
+				0791E9392FC9A9FD0075C872 /* NeonFlip */,
 			);
-			name = ClockNeonFlip;
+			name = NeonFlip;
 			packageProductDependencies = (
 			);
 			productName = ClockNeonFlip;
-			productReference = 0791E9372FC9A9FD0075C872 /* ClockNeonFlip.app */;
+			productReference = 0791E9372FC9A9FD0075C872 /* NeonFlip.app */;
 			productType = "com.apple.product-type.application";
 		};
-		0791E96A2FC9AB210075C872 /* ClockNeonFlipWidgetExtension */ = {
+		0791E96A2FC9AB210075C872 /* NeonFlipWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0791E9832FC9AB220075C872 /* Build configuration list for PBXNativeTarget "ClockNeonFlipWidgetExtension" */;
+			buildConfigurationList = 0791E9832FC9AB220075C872 /* Build configuration list for PBXNativeTarget "NeonFlipWidgetExtension" */;
 			buildPhases = (
 				0791E9672FC9AB210075C872 /* Sources */,
 				0791E9682FC9AB210075C872 /* Frameworks */,
@@ -157,13 +169,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				0791E9712FC9AB210075C872 /* ClockNeonFlipWidget */,
+				0791E9712FC9AB210075C872 /* NeonFlipWidget */,
 			);
-			name = ClockNeonFlipWidgetExtension;
+			name = NeonFlipWidgetExtension;
 			packageProductDependencies = (
 			);
 			productName = ClockNeonFlipWidgetExtension;
-			productReference = 0791E96B2FC9AB210075C872 /* ClockNeonFlipWidgetExtension.appex */;
+			productReference = 0791E96B2FC9AB210075C872 /* NeonFlipWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -184,7 +196,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 0791E9322FC9A9FD0075C872 /* Build configuration list for PBXProject "ClockNeonFlip" */;
+			buildConfigurationList = 0791E9322FC9A9FD0075C872 /* Build configuration list for PBXProject "NeonFlip" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -198,8 +210,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0791E9362FC9A9FD0075C872 /* ClockNeonFlip */,
-				0791E96A2FC9AB210075C872 /* ClockNeonFlipWidgetExtension */,
+				0791E9362FC9A9FD0075C872 /* NeonFlip */,
+				0791E96A2FC9AB210075C872 /* NeonFlipWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -241,7 +253,7 @@
 /* Begin PBXTargetDependency section */
 		0791E9802FC9AB220075C872 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 0791E96A2FC9AB210075C872 /* ClockNeonFlipWidgetExtension */;
+			target = 0791E96A2FC9AB210075C872 /* NeonFlipWidgetExtension */;
 			targetProxy = 0791E97F2FC9AB220075C872 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -441,8 +453,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P9M6LJ84SH;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ClockNeonFlipWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = ClockNeonFlipWidget;
+				INFOPLIST_FILE = NeonFlipWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NeonFlipWidget;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -471,8 +483,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = P9M6LJ84SH;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ClockNeonFlipWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = ClockNeonFlipWidget;
+				INFOPLIST_FILE = NeonFlipWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NeonFlipWidget;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -495,7 +507,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0791E9322FC9A9FD0075C872 /* Build configuration list for PBXProject "ClockNeonFlip" */ = {
+		0791E9322FC9A9FD0075C872 /* Build configuration list for PBXProject "NeonFlip" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0791E9402FC9A9FE0075C872 /* Debug */,
@@ -504,7 +516,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0791E9422FC9A9FE0075C872 /* Build configuration list for PBXNativeTarget "ClockNeonFlip" */ = {
+		0791E9422FC9A9FE0075C872 /* Build configuration list for PBXNativeTarget "NeonFlip" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0791E9432FC9A9FE0075C872 /* Debug */,
@@ -513,7 +525,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0791E9832FC9AB220075C872 /* Build configuration list for PBXNativeTarget "ClockNeonFlipWidgetExtension" */ = {
+		0791E9832FC9AB220075C872 /* Build configuration list for PBXNativeTarget "NeonFlipWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				0791E9842FC9AB220075C872 /* Debug */,
